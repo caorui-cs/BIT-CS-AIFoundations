@@ -1,0 +1,15 @@
+﻿02_2013-2014本科A卷_2011级_含解答
+整理日期：2026-11-05
+
+COM07043-2011级-人工智能基础(A卷.doc
+正文题头2013-2014学年第一学期；含答案及待修订批注。
+原始网页：https://github.com/Robin-WZQ/BIT-AI-Review/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/COM07043-2011%E7%BA%A7-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80(A%E5%8D%B7.doc
+原始下载：https://raw.githubusercontent.com/Robin-WZQ/BIT-AI-Review/main/大二下/人工智能/考试试卷/COM07043-2011级-人工智能基础(A卷.doc
+
+COM07043-2011级-人工智能基础(A卷)-标准答案 - 副本.doc
+同目录另一DOC的近同版本；属于同一套题，不另算一套。
+原始网页：https://github.com/zedarbit/BITCS-final-exam-learning-materials-1/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E8%80%83%E8%AF%95%E5%8D%B7/COM07043-2011%E7%BA%A7-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80(A%E5%8D%B7)-%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88%20-%20%E5%89%AF%E6%9C%AC.doc
+原始下载：https://raw.githubusercontent.com/zedarbit/BITCS-final-exam-learning-materials-1/main/人工智能基础/考试卷/COM07043-2011级-人工智能基础(A卷)-标准答案 - 副本.doc
+
+本文件夹两份DOC属于同一套试卷的近同版本，保留两个来源，不另算两套。
+部分解答含待修订批注，使用时需复核。

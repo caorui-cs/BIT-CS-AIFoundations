@@ -1,0 +1,9 @@
+﻿01_2021英文试题模板_2019级
+整理日期：2026-11-05
+
+2021年人工智能期末试题模板.doc
+模板；正文题头2019级，学年栏留空；题型分值10/20/50/20；非完整标准答案版。
+原始网页：https://github.com/Robin-WZQ/BIT-AI-Review/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/2021%E5%B9%B4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E6%A8%A1%E6%9D%BF.doc
+原始下载：https://raw.githubusercontent.com/Robin-WZQ/BIT-AI-Review/main/大二下/人工智能/考试试卷/2021年人工智能期末试题模板.doc
+
+文件名标注2021，正文题头2019级，学年栏留空；不补造具体考试日期。

@@ -1,0 +1,7 @@
+﻿05_2010-2011研究生_计算题节选
+整理日期：2026-11-05
+
+北京理工大学研究生《人工智能》期末试题.pdf
+仅2页；从第四大题计算题开始，是节选而非完整试卷。
+原始网页：https://github.com/Robin-WZQ/BIT-AI-Review/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%94%9F%E3%80%8A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf
+原始下载：https://raw.githubusercontent.com/Robin-WZQ/BIT-AI-Review/main/大二下/人工智能/考试试卷/北京理工大学研究生《人工智能》期末试题.pdf
